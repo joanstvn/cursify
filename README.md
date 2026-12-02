@@ -5,18 +5,6 @@ Cursify es una aplicación web académica para explorar cursos, consultar leccio
 ## Enlaces
 
 - **Aplicación web:** [curs1fy.vercel.app](https://curs1fy.vercel.app/)
-- **Repositorio GitHub:** [github.com/joanstvn/cursify](https://github.com/joanstvn/cursify)
-
-## Características principales
-
-- Catálogo de cursos por categorías, con búsqueda, filtros por nivel y ordenamiento.
-- Fichas de curso con instructor, duración, nivel y contenido de aprendizaje.
-- Vistas de lecciones para recorrer el contenido de los cursos.
-- Registro, inicio de sesión y recuperación de contraseña de demostración.
-- Panel de estudiante con resumen de avance, cursos y certificados.
-- Panel de administración con resumen y gestión demostrativa de usuarios, cursos, categorías y configuración.
-- Interfaz adaptable a móvil y escritorio, construida con React y Material UI.
-- Backend REST con Express para autenticación y persistencia en PostgreSQL (Neon).
 
 ## Acceso de demostración
 
@@ -28,6 +16,17 @@ Puedes ingresar con estas cuentas incluidas para probar los roles de la platafor
 | Estudiante | `estudiante@cursify.com` | `estudiante123` |
 
 Son cuentas públicas de demostración; no uses datos personales ni reutilices esas contraseñas en otros servicios.
+
+## Características principales
+
+- Catálogo de cursos por categorías, con búsqueda, filtros por nivel y ordenamiento.
+- Fichas de curso con instructor, duración, nivel y contenido de aprendizaje.
+- Vistas de lecciones para recorrer el contenido de los cursos.
+- Registro, inicio de sesión y recuperación de contraseña de demostración.
+- Panel de estudiante con resumen de avance, cursos y certificados.
+- Panel de administración con resumen y gestión demostrativa de usuarios, cursos, categorías y configuración.
+- Interfaz adaptable a móvil y escritorio, construida con React y Material UI.
+- Backend REST con Express para autenticación y persistencia en PostgreSQL (Neon).
 
 ## Interfaz gráfica
 
@@ -120,12 +119,6 @@ Vite muestra la URL local; por defecto es `http://localhost:5173`. Si el backend
 ```env
 VITE_API_URL=http://localhost:4000/api/auth
 ```
-
-## Despliegue
-
-El frontend se despliega en **Vercel** usando `frontend/` como directorio raíz, comando de build `npm run build` y directorio de salida `dist`. Configura `VITE_API_URL` con la URL pública del backend seguida de `/api/auth`.
-
-El backend se despliega en **Render** mediante [`render.yaml`](render.yaml), con `backend/` como directorio raíz. Configura la variable secreta `DATABASE_URL` en el servicio Render. Render proporciona `PORT` automáticamente. El endpoint `/` sirve como comprobación de salud.
 
 ## Datos importantes del autor
 
