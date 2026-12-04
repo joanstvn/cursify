@@ -5,6 +5,7 @@ Cursify es una aplicación web académica para explorar cursos, consultar leccio
 ## Enlaces
 
 - **Aplicación web:** [curs1fy.vercel.app](https://curs1fy.vercel.app/)
+- **API:** [cursify-api.onrender.com](https://cursify-api.onrender.com)
 
 ## Acceso de demostración
 
